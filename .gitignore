@@ -1,0 +1,16 @@
+# .NET
+bin/
+obj/
+
+# Node / Angular
+node_modules/
+dist/
+.angular/
+npm-debug.log*
+
+# Editor / OS
+.vs/
+.vscode/*
+!.vscode/extensions.json
+*.user
+.DS_Store

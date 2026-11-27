@@ -1,0 +1,12 @@
+<main>
+  <h1>Order Portal</h1>
+  @if (healthStatus() === 'connected') {
+    <p>API connected</p>
+  } @else if (healthStatus() === 'not-reachable') {
+    <p>API not reachable</p>
+  } @else {
+    <p>Checking…</p>
+  }
+</main>
+
+<router-outlet />
